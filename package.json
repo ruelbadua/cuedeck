@@ -1,7 +1,7 @@
 {
   "name": "worship-presenter",
   "productName": "CueDeck",
-  "version": "0.1.0",
+  "version": "0.1.3",
   "description": "CueDeck: offline worship presentation for churches",
   "main": "./out/main/index.js",
   "author": "Church Media Team",
