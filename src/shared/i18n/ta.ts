@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const ta: Dict = {
+  'nav.songs': 'பாடல்கள்', 'nav.scratch': 'விரைவு ஸ்லைடுகள்', 'nav.playlists': 'ஆராதனை பட்டியல்கள்', 'nav.presentations': 'விளக்கக்காட்சிகள்', 'nav.bible': 'வேதாகமம்',
+  'nav.media': 'மீடியா நூலகம்', 'nav.images': 'படங்கள்', 'nav.videos': 'காணொளிகள்', 'nav.audio': 'ஒலி', 'nav.backgrounds': 'பின்னணிகள்', 'nav.announcements': 'அறிவிப்புகள்',
+  'nav.themes': 'தீம்கள் மற்றும் வார்ப்புருக்கள்', 'nav.show': 'நேரங்காட்டிகள், செய்திகள், மேடை', 'nav.control': 'மேக்ரோக்கள், ஒலி, நேரலை', 'nav.recent': 'சமீபத்தில் பயன்படுத்தியவை',
+  'top.saved': 'அனைத்து மாற்றங்களும் சேமிக்கப்பட்டன', 'top.saving': 'சேமிக்கிறது…', 'top.saveFailed': 'சேமிக்க முடியவில்லை', 'top.undo': 'செயல்தவிர்', 'top.redo': 'மீண்டும் செய்',
+  'top.transfer': 'இறக்குமதி மற்றும் ஏற்றுமதி', 'top.rehearsal': 'ஒத்திகை', 'top.rehearsalOn': 'ஒத்திகை இயங்குகிறது — வெளியேறு', 'top.audienceOff': 'சபையின் திரை அணைக்கப்பட்டுள்ளது',
+  'top.audienceOn': 'சபை: {name}', 'top.audienceWindow': 'சபை: சாளரம் (ஒரே திரை)', 'top.open': 'திற', 'top.close': 'மூடு',
+  'top.exitFullscreen': 'முழுத்திரையிலிருந்து வெளியேறு', 'top.returnFullscreen': 'முழுத்திரைக்குத் திரும்பு', 'top.stageOff': 'மேடைத் திரை அணைக்கப்பட்டுள்ளது — திற',
+  'top.stageOn': 'மேடை: {name} — மூடு', 'top.stageFull': 'மேடை முழுத்திரை', 'top.stageExitFull': 'மேடை முழுத்திரையிலிருந்து வெளியேறு',
+  'top.settings': 'அமைப்புகள்', 'top.help': 'உதவி மற்றும் குறுக்குவழிகள்',
+  'top.windowWord': 'சாளரம்',
+  'live.clear': 'வெளியீடு காலி', 'live.black': 'கருப்புத் திரை', 'live.test': 'சோதனை வடிவம்', 'live.frozen': 'உறைந்துள்ளது', 'live.live': 'நேரலை',
+  'ctl.previous': 'முந்தையது', 'ctl.next': 'அடுத்தது', 'ctl.item': 'உருப்படி', 'ctl.goLive': 'நேரலையில் காட்டு', 'ctl.cut': 'நேரடி மாற்றம்', 'ctl.clearText': 'உரையை மறை',
+  'ctl.clearBackground': 'பின்னணியை நீக்கு', 'ctl.clearAll': 'அனைத்தையும் அழி', 'ctl.freeze': 'உறைய வை', 'ctl.unfreeze': 'உறைவை நீக்கு', 'ctl.zoomIn': 'பெரிதாக்கு', 'ctl.zoomOut': 'சிறிதாக்கு',
+  'ctl.resetZoom': 'மீட்டமை', 'ctl.transition': 'மாற்றம்', 'ctl.black': 'கருப்புத் திரை', 'ctl.blackOn': 'கருப்புத் திரை இயங்குகிறது',
+  'ctl.onAir': 'நேரலை: {total} இல் ஸ்லைடு {n}', 'ctl.onAirOther': 'நேரலை: வேறொரு பட்டியலின் ஸ்லைடு', 'ctl.nothingOnAir': 'நேரலையில் எதுவும் இல்லை',
+  'banner.rehearsal': 'ஒத்திகை — இங்கே நீங்கள் செய்யும் எதுவும் சபையின் திரை, மேடைத் திரை அல்லது உலாவி மூலங்களைச் சென்றடையாது.', 'banner.exit': 'ஒத்திகையிலிருந்து வெளியேறு',
+  'pane.preview': 'முன்னோட்டம் — சபையின் திரையில் இல்லை', 'pane.rehearsal': 'ஒத்திகை — சபை இதைப் பார்க்கவில்லை', 'pane.live': 'நேரலை — சபை இப்போது பார்ப்பது', 'pane.nothing': 'நேரலை — எதுவும் காட்டப்படவில்லை',
+  'settings.language': 'மொழி', 'settings.languageHint': 'இயக்குநர் சாளரத்தை மாற்றுகிறது. பாடல் வரிகள், வேத வசனங்கள், உதவிக் கட்டுரைகள் மற்றும் சபையின் திரை மொழிபெயர்க்கப்படாது.',
+  'settings.title': 'அமைப்புகள்', 'settings.general': 'பொது', 'settings.screens': 'திரைகள்', 'settings.playback': 'இயக்கம்', 'settings.appearance': 'தோற்றம்', 'settings.theme': 'தீம்', 'settings.themeDark': 'இருண்ட', 'settings.themeLight': 'ஒளி', 'settings.themeSystem': 'கணினியைப் பின்பற்று',
+  'nav.groupLibrary': 'நூலகம்', 'nav.groupMedia': 'ஊடகம்', 'nav.groupTools': 'கருவிகள்',
+  'settings.displays': 'காட்சிகள் & வெளியீடு', 'settings.logo': 'லோகோ & வாட்டர்மார்க்', 'settings.ccli': 'பாடல் உரிமை விவரம் மற்றும் CCLI', 'settings.midi': 'MIDI கட்டுப்பாடு', 'settings.playbackThemes': 'இயக்கம் & தீம்கள்',
+  'mod.overlays': 'டைமர்கள் & செய்திகள்', 'mod.countdown': 'கவுண்ட்டவுன்', 'mod.audience': 'பார்வையாளர் திரை', 'mod.stage': 'மேடைத் திரை', 'mod.motion': 'இயக்க லூப்கள்', 'mod.more': 'மேலும்', 'top.unsaved': 'சேமிக்கப்படாத மாற்றங்கள்', 'top.search': 'பாடல்கள், விளக்கக்காட்சிகள், பட்டியல்களைத் தேடுக…', 'top.playlist': 'பட்டியலைத் தேர்வு செய்க'
+}

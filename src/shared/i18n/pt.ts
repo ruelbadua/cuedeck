@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const pt: Dict = {
+  'nav.songs': 'Músicas', 'nav.scratch': 'Slides rápidos', 'nav.playlists': 'Listas de culto', 'nav.presentations': 'Apresentações', 'nav.bible': 'Bíblia',
+  'nav.media': 'Biblioteca de mídia', 'nav.images': 'Imagens', 'nav.videos': 'Vídeos', 'nav.audio': 'Áudio', 'nav.backgrounds': 'Fundos', 'nav.announcements': 'Avisos',
+  'nav.themes': 'Temas e modelos', 'nav.show': 'Cronômetros, mensagens, palco', 'nav.control': 'Macros, áudio, transmissão', 'nav.recent': 'Usados recentemente',
+  'top.saved': 'Todas as alterações salvas', 'top.saving': 'Salvando…', 'top.saveFailed': 'Falha ao salvar', 'top.undo': 'Desfazer', 'top.redo': 'Refazer',
+  'top.transfer': 'Importar e exportar', 'top.rehearsal': 'Ensaio', 'top.rehearsalOn': 'Ensaio ATIVO — Sair', 'top.audienceOff': 'Tela do público desligada',
+  'top.audienceOn': 'Público: {name}', 'top.audienceWindow': 'Público: janela (tela única)', 'top.open': 'Abrir', 'top.close': 'Fechar',
+  'top.exitFullscreen': 'Sair da tela cheia', 'top.returnFullscreen': 'Voltar à tela cheia', 'top.stageOff': 'Tela do palco desligada — Abrir',
+  'top.stageOn': 'Palco: {name} — Fechar', 'top.stageFull': 'Palco em tela cheia', 'top.stageExitFull': 'Sair da tela cheia do palco',
+  'top.settings': 'Configurações', 'top.help': 'Ajuda e atalhos',
+  'top.windowWord': 'janela',
+  'live.clear': 'Saída limpa', 'live.black': 'TELA PRETA', 'live.test': 'PADRÃO DE TESTE', 'live.frozen': 'CONGELADO', 'live.live': 'AO VIVO',
+  'ctl.previous': 'Anterior', 'ctl.next': 'Próximo', 'ctl.item': 'Item', 'ctl.goLive': 'Projetar', 'ctl.cut': 'Corte', 'ctl.clearText': 'Ocultar texto',
+  'ctl.clearBackground': 'Remover fundo', 'ctl.clearAll': 'Limpar tudo', 'ctl.freeze': 'Congelar', 'ctl.unfreeze': 'Descongelar', 'ctl.zoomIn': 'Ampliar', 'ctl.zoomOut': 'Reduzir',
+  'ctl.resetZoom': 'Redefinir', 'ctl.transition': 'Transição', 'ctl.black': 'Tela preta', 'ctl.blackOn': 'Tela preta ATIVA',
+  'ctl.onAir': 'Ao vivo: slide {n} de {total}', 'ctl.onAirOther': 'Ao vivo: um slide de outra lista', 'ctl.nothingOnAir': 'Nada ao vivo',
+  'banner.rehearsal': 'ENSAIO — nada do que você faz aqui chega à tela do público, ao palco ou às fontes do navegador.', 'banner.exit': 'Sair do ensaio',
+  'pane.preview': 'PRÉVIA — não está na tela do público', 'pane.rehearsal': 'ENSAIO — o público não está vendo isto', 'pane.live': 'AO VIVO — o que o público vê agora', 'pane.nothing': 'AO VIVO — nada na tela',
+  'settings.language': 'Idioma', 'settings.languageHint': 'Muda a janela do operador. Letras das músicas, texto bíblico, artigos de ajuda e a tela do público não são traduzidos.',
+  'settings.title': 'Definições', 'settings.general': 'Geral', 'settings.screens': 'Ecrãs', 'settings.playback': 'Reprodução', 'settings.appearance': 'Aparência', 'settings.theme': 'Tema', 'settings.themeDark': 'Escuro', 'settings.themeLight': 'Claro', 'settings.themeSystem': 'Igual ao sistema',
+  'nav.groupLibrary': 'Biblioteca', 'nav.groupMedia': 'Multimédia', 'nav.groupTools': 'Ferramentas',
+  'settings.displays': 'Ecrãs e saída', 'settings.logo': 'Logótipo e marca de água', 'settings.ccli': 'Créditos das músicas e CCLI', 'settings.midi': 'Controle MIDI', 'settings.playbackThemes': 'Reprodução e temas',
+  'mod.overlays': 'Temporizadores e mensagens', 'mod.countdown': 'Contagem decrescente', 'mod.audience': 'Ecrã do público', 'mod.stage': 'Ecrã do palco', 'mod.motion': 'Fundos em ciclo', 'mod.more': 'Mais', 'top.unsaved': 'Alterações por guardar', 'top.search': 'Pesquisar músicas, apresentações, listas…', 'top.playlist': 'Escolher uma lista'
+}

@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const hi: Dict = {
+  'nav.songs': 'गीत', 'nav.scratch': 'त्वरित स्लाइड', 'nav.playlists': 'सभा सूची', 'nav.presentations': 'प्रस्तुतियाँ', 'nav.bible': 'बाइबल',
+  'nav.media': 'मीडिया लाइब्रेरी', 'nav.images': 'चित्र', 'nav.videos': 'वीडियो', 'nav.audio': 'ऑडियो', 'nav.backgrounds': 'पृष्ठभूमि', 'nav.announcements': 'घोषणाएँ',
+  'nav.themes': 'थीम और टेम्पलेट', 'nav.show': 'टाइमर, संदेश, मंच', 'nav.control': 'मैक्रो, ऑडियो, स्ट्रीमिंग', 'nav.recent': 'हाल में उपयोग किए गए',
+  'top.saved': 'सभी बदलाव सहेजे गए', 'top.saving': 'सहेजा जा रहा है…', 'top.saveFailed': 'सहेजना विफल रहा', 'top.undo': 'पूर्ववत करें', 'top.redo': 'फिर से करें',
+  'top.transfer': 'आयात और निर्यात', 'top.rehearsal': 'पूर्वाभ्यास', 'top.rehearsalOn': 'पूर्वाभ्यास चालू — बाहर निकलें', 'top.audienceOff': 'श्रोताओं की स्क्रीन बंद',
+  'top.audienceOn': 'श्रोता: {name}', 'top.audienceWindow': 'श्रोता: विंडो (एक डिस्प्ले)', 'top.open': 'खोलें', 'top.close': 'बंद करें',
+  'top.exitFullscreen': 'पूर्ण स्क्रीन से बाहर निकलें', 'top.returnFullscreen': 'पूर्ण स्क्रीन पर लौटें', 'top.stageOff': 'मंच की स्क्रीन बंद — खोलें',
+  'top.stageOn': 'मंच: {name} — बंद करें', 'top.stageFull': 'मंच पूर्ण स्क्रीन', 'top.stageExitFull': 'मंच की पूर्ण स्क्रीन से बाहर निकलें',
+  'top.settings': 'सेटिंग्स', 'top.help': 'सहायता और शॉर्टकट',
+  'top.windowWord': 'विंडो',
+  'live.clear': 'आउटपुट खाली', 'live.black': 'काली स्क्रीन', 'live.test': 'टेस्ट पैटर्न', 'live.frozen': 'फ़्रीज़', 'live.live': 'लाइव',
+  'ctl.previous': 'पिछला', 'ctl.next': 'अगला', 'ctl.item': 'आइटम', 'ctl.goLive': 'लाइव करें', 'ctl.cut': 'सीधा बदलाव', 'ctl.clearText': 'पाठ छिपाएँ',
+  'ctl.clearBackground': 'पृष्ठभूमि हटाएँ', 'ctl.clearAll': 'सब साफ़ करें', 'ctl.freeze': 'फ़्रीज़ करें', 'ctl.unfreeze': 'फ़्रीज़ हटाएँ', 'ctl.zoomIn': 'ज़ूम इन', 'ctl.zoomOut': 'ज़ूम आउट',
+  'ctl.resetZoom': 'रीसेट', 'ctl.transition': 'ट्रांज़िशन', 'ctl.black': 'काली स्क्रीन', 'ctl.blackOn': 'काली स्क्रीन चालू',
+  'ctl.onAir': 'लाइव: {total} में से स्लाइड {n}', 'ctl.onAirOther': 'लाइव: किसी दूसरी सूची की स्लाइड', 'ctl.nothingOnAir': 'कुछ भी लाइव नहीं',
+  'banner.rehearsal': 'पूर्वाभ्यास — यहाँ आप जो भी करते हैं वह श्रोताओं की स्क्रीन, मंच की स्क्रीन या ब्राउज़र स्रोतों तक नहीं पहुँचता।', 'banner.exit': 'पूर्वाभ्यास से बाहर निकलें',
+  'pane.preview': 'पूर्वावलोकन — श्रोताओं की स्क्रीन पर नहीं', 'pane.rehearsal': 'पूर्वाभ्यास — श्रोता इसे नहीं देख रहे', 'pane.live': 'लाइव — श्रोता अभी जो देख रहे हैं', 'pane.nothing': 'लाइव — कुछ भी प्रदर्शित नहीं',
+  'settings.language': 'भाषा', 'settings.languageHint': 'ऑपरेटर विंडो बदलती है। गीतों के बोल, बाइबल का पाठ, सहायता लेख और श्रोताओं की स्क्रीन का अनुवाद नहीं किया जाता।',
+  'settings.title': 'सेटिंग्स', 'settings.general': 'सामान्य', 'settings.screens': 'स्क्रीन', 'settings.playback': 'प्लेबैक', 'settings.appearance': 'दिखावट', 'settings.theme': 'थीम', 'settings.themeDark': 'गहरा', 'settings.themeLight': 'हल्का', 'settings.themeSystem': 'सिस्टम के अनुसार',
+  'nav.groupLibrary': 'लाइब्रेरी', 'nav.groupMedia': 'मीडिया', 'nav.groupTools': 'उपकरण',
+  'settings.displays': 'डिस्प्ले और आउटपुट', 'settings.logo': 'लोगो और वॉटरमार्क', 'settings.ccli': 'गीत श्रेय और CCLI', 'settings.midi': 'MIDI नियंत्रण', 'settings.playbackThemes': 'प्लेबैक और थीम',
+  'mod.overlays': 'टाइमर और संदेश', 'mod.countdown': 'काउंटडाउन', 'mod.audience': 'दर्शक डिस्प्ले', 'mod.stage': 'स्टेज डिस्प्ले', 'mod.motion': 'मोशन लूप', 'mod.more': 'और', 'top.unsaved': 'बिना सहेजे बदलाव', 'top.search': 'गीत, प्रस्तुति, प्लेलिस्ट खोजें…', 'top.playlist': 'प्लेलिस्ट चुनें'
+}

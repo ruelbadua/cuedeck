@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const tl: Dict = {
+  'nav.songs': 'Mga awit', 'nav.scratch': 'Mabilis na slide', 'nav.playlists': 'Mga listahan ng serbisyo', 'nav.presentations': 'Mga presentasyon', 'nav.bible': 'Biblia',
+  'nav.media': 'Aklatan ng media', 'nav.images': 'Mga larawan', 'nav.videos': 'Mga video', 'nav.audio': 'Audio', 'nav.backgrounds': 'Mga background', 'nav.announcements': 'Mga anunsyo',
+  'nav.themes': 'Mga tema at template', 'nav.show': 'Mga timer, mensahe, entablado', 'nav.control': 'Mga macro, audio, streaming', 'nav.recent': 'Kamakailang ginamit',
+  'top.saved': 'Nai-save na ang lahat ng pagbabago', 'top.saving': 'Sine-save…', 'top.saveFailed': 'Hindi na-save', 'top.undo': 'I-undo', 'top.redo': 'I-redo',
+  'top.transfer': 'Mag-import at mag-export', 'top.rehearsal': 'Pag-eensayo', 'top.rehearsalOn': 'NAKA-ON ang pag-eensayo — Lumabas', 'top.audienceOff': 'Patay ang screen ng kongregasyon',
+  'top.audienceOn': 'Kongregasyon: {name}', 'top.audienceWindow': 'Kongregasyon: window (isang display)', 'top.open': 'Buksan', 'top.close': 'Isara',
+  'top.exitFullscreen': 'Lumabas sa full screen', 'top.returnFullscreen': 'Bumalik sa full screen', 'top.stageOff': 'Patay ang screen ng entablado — Buksan',
+  'top.stageOn': 'Entablado: {name} — Isara', 'top.stageFull': 'Full screen ang entablado', 'top.stageExitFull': 'Lumabas sa full screen ng entablado',
+  'top.settings': 'Mga setting', 'top.help': 'Tulong at mga shortcut',
+  'top.windowWord': 'window',
+  'live.clear': 'Malinis ang output', 'live.black': 'ITIM NA SCREEN', 'live.test': 'TEST PATTERN', 'live.frozen': 'NAKA-FREEZE', 'live.live': 'LIVE',
+  'ctl.previous': 'Nakaraan', 'ctl.next': 'Susunod', 'ctl.item': 'Aytem', 'ctl.goLive': 'I-live', 'ctl.cut': 'Putol', 'ctl.clearText': 'Itago ang teksto',
+  'ctl.clearBackground': 'Alisin ang background', 'ctl.clearAll': 'Burahin lahat', 'ctl.freeze': 'I-freeze', 'ctl.unfreeze': 'I-unfreeze', 'ctl.zoomIn': 'I-zoom in', 'ctl.zoomOut': 'I-zoom out',
+  'ctl.resetZoom': 'I-reset', 'ctl.transition': 'Transition', 'ctl.black': 'Itim na screen', 'ctl.blackOn': 'NAKA-ON ang itim na screen',
+  'ctl.onAir': 'Naka-live: slide {n} sa {total}', 'ctl.onAirOther': 'Naka-live: slide mula sa ibang listahan', 'ctl.nothingOnAir': 'Walang naka-live',
+  'banner.rehearsal': 'PAG-EENSAYO — walang makararating sa screen ng kongregasyon, sa entablado, o sa mga browser source ang anumang gagawin mo rito.', 'banner.exit': 'Lumabas sa pag-eensayo',
+  'pane.preview': 'PREVIEW — wala sa screen ng kongregasyon', 'pane.rehearsal': 'PAG-EENSAYO — hindi ito nakikita ng kongregasyon', 'pane.live': 'LIVE — ang nakikita ng kongregasyon ngayon', 'pane.nothing': 'LIVE — walang naka-display',
+  'settings.language': 'Wika', 'settings.languageHint': 'Binabago ang window ng operator. Hindi isinasalin ang mga titik ng awit, teksto ng Biblia, mga artikulo ng Tulong, at screen ng kongregasyon.',
+  'settings.title': 'Mga Setting', 'settings.general': 'Pangkalahatan', 'settings.screens': 'Mga Screen', 'settings.playback': 'Pag-play', 'settings.appearance': 'Hitsura', 'settings.theme': 'Tema', 'settings.themeDark': 'Madilim', 'settings.themeLight': 'Maliwanag', 'settings.themeSystem': 'Ayon sa system',
+  'nav.groupLibrary': 'Aklatan', 'nav.groupMedia': 'Media', 'nav.groupTools': 'Mga Kagamitan',
+  'settings.displays': 'Mga Display at Output', 'settings.logo': 'Logo at Watermark', 'settings.ccli': 'Kredito ng awit at CCLI', 'settings.midi': 'Kontrol sa MIDI', 'settings.playbackThemes': 'Pag-play at Mga Tema',
+  'mod.overlays': 'Mga timer at mensahe', 'mod.countdown': 'Countdown', 'mod.audience': 'Display ng audience', 'mod.stage': 'Display sa entablado', 'mod.motion': 'Mga motion loop', 'mod.more': 'Higit pa', 'top.unsaved': 'Mga pagbabagong hindi pa na-save', 'top.search': 'Maghanap ng kanta, presentasyon, playlist…', 'top.playlist': 'Pumili ng playlist'
+}

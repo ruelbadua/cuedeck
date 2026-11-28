@@ -1,0 +1,30 @@
+# Builds the Windows installer and publishes it as a GitHub Release, which installed copies of Shepherd pick up as an update.
+# To release: set "version" in package.json (e.g. 0.2.0), commit, then push a tag with the same number: git tag v0.2.0 && git push origin v0.2.0
+name: Release
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write # to create the release and upload the installer
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: The tag matches package.json
+        shell: bash
+        run: |
+          v=$(node -p "require('./package.json').version")
+          [ "v$v" = "${GITHUB_REF_NAME}" ] || { echo "package.json says $v but the tag is ${GITHUB_REF_NAME}"; exit 1; }
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+      - name: Build the installer and publish the release
+        run: npx electron-builder --win nsis --publish always -c.publish.provider=github -c.publish.releaseType=release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,21 @@
+appId: org.church.worshippresenter
+productName: CueDeck
+# appId stays the same, so CueDeck installs over (and updates) earlier Worship Presenter installs.
+icon: build/icon.png
+directories:
+  output: dist
+files:
+  - out/**
+npmRebuild: true
+win:
+  icon: build/icon.ico
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  perMachine: false
+mac:
+  extendInfo:
+    NSCameraUsageDescription: CueDeck shows your camera or capture card next to the slides, on the screen and on the stream.

@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const ko: Dict = {
+  'nav.songs': '찬양', 'nav.scratch': '빠른 슬라이드', 'nav.playlists': '예배 순서', 'nav.presentations': '프레젠테이션', 'nav.bible': '성경',
+  'nav.media': '미디어 라이브러리', 'nav.images': '이미지', 'nav.videos': '동영상', 'nav.audio': '오디오', 'nav.backgrounds': '배경', 'nav.announcements': '광고',
+  'nav.themes': '테마 및 템플릿', 'nav.show': '타이머, 메시지, 무대', 'nav.control': '매크로, 오디오, 스트리밍', 'nav.recent': '최근 사용',
+  'top.saved': '모든 변경 사항이 저장됨', 'top.saving': '저장 중…', 'top.saveFailed': '저장 실패', 'top.undo': '실행 취소', 'top.redo': '다시 실행',
+  'top.transfer': '가져오기 및 내보내기', 'top.rehearsal': '리허설', 'top.rehearsalOn': '리허설 켜짐 — 종료', 'top.audienceOff': '회중 화면 꺼짐',
+  'top.audienceOn': '회중: {name}', 'top.audienceWindow': '회중: 창 (단일 디스플레이)', 'top.open': '열기', 'top.close': '닫기',
+  'top.exitFullscreen': '전체 화면 종료', 'top.returnFullscreen': '전체 화면으로 돌아가기', 'top.stageOff': '무대 화면 꺼짐 — 열기',
+  'top.stageOn': '무대: {name} — 닫기', 'top.stageFull': '무대 전체 화면', 'top.stageExitFull': '무대 전체 화면 종료',
+  'top.settings': '설정', 'top.help': '도움말 및 단축키',
+  'top.windowWord': '창',
+  'live.clear': '출력 비움', 'live.black': '검은 화면', 'live.test': '테스트 패턴', 'live.frozen': '정지됨', 'live.live': '송출 중',
+  'ctl.previous': '이전', 'ctl.next': '다음', 'ctl.item': '항목', 'ctl.goLive': '송출', 'ctl.cut': '즉시 전환', 'ctl.clearText': '텍스트 숨기기',
+  'ctl.clearBackground': '배경 지우기', 'ctl.clearAll': '모두 지우기', 'ctl.freeze': '정지', 'ctl.unfreeze': '정지 해제', 'ctl.zoomIn': '확대', 'ctl.zoomOut': '축소',
+  'ctl.resetZoom': '초기화', 'ctl.transition': '전환 효과', 'ctl.black': '검은 화면', 'ctl.blackOn': '검은 화면 켜짐',
+  'ctl.onAir': '송출 중: {total}장 중 {n}번째 슬라이드', 'ctl.onAirOther': '송출 중: 다른 목록의 슬라이드', 'ctl.nothingOnAir': '송출 중인 것 없음',
+  'banner.rehearsal': '리허설 — 여기서 하는 어떤 작업도 회중 화면, 무대 화면, 브라우저 소스에 나타나지 않습니다.', 'banner.exit': '리허설 종료',
+  'pane.preview': '미리보기 — 회중 화면에 나가지 않음', 'pane.rehearsal': '리허설 — 회중에게 보이지 않음', 'pane.live': '송출 중 — 지금 회중이 보는 화면', 'pane.nothing': '송출 중 — 표시 내용 없음',
+  'settings.language': '언어', 'settings.languageHint': '운영자 창이 바뀝니다. 찬양 가사, 성경 본문, 도움말 문서, 회중 화면은 번역되지 않습니다.',
+  'settings.title': '설정', 'settings.general': '일반', 'settings.screens': '화면', 'settings.playback': '재생', 'settings.appearance': '화면 모양', 'settings.theme': '테마', 'settings.themeDark': '어둡게', 'settings.themeLight': '밝게', 'settings.themeSystem': '시스템에 맞춤',
+  'nav.groupLibrary': '라이브러리', 'nav.groupMedia': '미디어', 'nav.groupTools': '도구',
+  'settings.displays': '디스플레이 및 출력', 'settings.logo': '로고 및 워터마크', 'settings.ccli': '곡 저작권 표시 및 CCLI', 'settings.midi': 'MIDI 제어', 'settings.playbackThemes': '재생 및 테마',
+  'mod.overlays': '타이머 및 메시지', 'mod.countdown': '카운트다운', 'mod.audience': '관객 화면', 'mod.stage': '무대 화면', 'mod.motion': '모션 루프', 'mod.more': '더 보기', 'top.unsaved': '저장되지 않은 변경 사항', 'top.search': '곡, 프레젠테이션, 재생목록 검색…', 'top.playlist': '재생목록 선택'
+}

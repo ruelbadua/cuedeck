@@ -1,0 +1,25 @@
+import type { Dict } from './en'
+export const zh: Dict = {
+  'nav.songs': '诗歌', 'nav.scratch': '临时幻灯片', 'nav.playlists': '敬拜流程', 'nav.presentations': '演示文稿', 'nav.bible': '圣经',
+  'nav.media': '媒体库', 'nav.images': '图片', 'nav.videos': '视频', 'nav.audio': '音频', 'nav.backgrounds': '背景', 'nav.announcements': '通知',
+  'nav.themes': '主题和模板', 'nav.show': '计时器、消息、舞台', 'nav.control': '宏、音频、直播', 'nav.recent': '最近使用',
+  'top.saved': '所有更改已保存', 'top.saving': '正在保存…', 'top.saveFailed': '保存失败', 'top.undo': '撤销', 'top.redo': '重做',
+  'top.transfer': '导入和导出', 'top.rehearsal': '彩排', 'top.rehearsalOn': '彩排已开启 — 退出', 'top.audienceOff': '观众屏幕已关闭',
+  'top.audienceOn': '观众：{name}', 'top.audienceWindow': '观众：窗口（单显示器）', 'top.open': '打开', 'top.close': '关闭',
+  'top.exitFullscreen': '退出全屏', 'top.returnFullscreen': '返回全屏', 'top.stageOff': '舞台屏幕已关闭 — 打开',
+  'top.stageOn': '舞台：{name} — 关闭', 'top.stageFull': '舞台全屏', 'top.stageExitFull': '退出舞台全屏',
+  'top.settings': '设置', 'top.help': '帮助和快捷键',
+  'top.windowWord': '窗口',
+  'live.clear': '输出已清空', 'live.black': '黑屏', 'live.test': '测试图案', 'live.frozen': '已冻结', 'live.live': '直播中',
+  'ctl.previous': '上一页', 'ctl.next': '下一页', 'ctl.item': '项目', 'ctl.goLive': '上屏', 'ctl.cut': '直接切换', 'ctl.clearText': '隐藏文字',
+  'ctl.clearBackground': '清除背景', 'ctl.clearAll': '全部清除', 'ctl.freeze': '冻结', 'ctl.unfreeze': '取消冻结', 'ctl.zoomIn': '放大', 'ctl.zoomOut': '缩小',
+  'ctl.resetZoom': '重置', 'ctl.transition': '转场', 'ctl.black': '黑屏', 'ctl.blackOn': '黑屏已开启',
+  'ctl.onAir': '正在上屏：第 {n} 张，共 {total} 张', 'ctl.onAirOther': '正在上屏：来自其他列表的幻灯片', 'ctl.nothingOnAir': '没有上屏内容',
+  'banner.rehearsal': '彩排 — 您在这里的任何操作都不会出现在观众屏幕、舞台屏幕或浏览器源上。', 'banner.exit': '退出彩排',
+  'pane.preview': '预览 — 未显示在观众屏幕上', 'pane.rehearsal': '彩排 — 观众看不到这里', 'pane.live': '直播中 — 观众现在看到的画面', 'pane.nothing': '直播中 — 没有内容',
+  'settings.language': '语言', 'settings.languageHint': '更改操作员窗口的语言。歌词、圣经经文、帮助文章和观众屏幕不会被翻译。',
+  'settings.title': '设置', 'settings.general': '常规', 'settings.screens': '屏幕', 'settings.playback': '播放', 'settings.appearance': '外观', 'settings.theme': '主题', 'settings.themeDark': '深色', 'settings.themeLight': '浅色', 'settings.themeSystem': '跟随系统',
+  'nav.groupLibrary': '资料库', 'nav.groupMedia': '媒体', 'nav.groupTools': '工具',
+  'settings.displays': '显示与输出', 'settings.logo': '标志与水印', 'settings.ccli': '歌曲版权与 CCLI', 'settings.midi': 'MIDI 控制', 'settings.playbackThemes': '播放与主题',
+  'mod.overlays': '计时器和消息', 'mod.countdown': '倒计时', 'mod.audience': '观众屏幕', 'mod.stage': '舞台屏幕', 'mod.motion': '动态循环', 'mod.more': '更多', 'top.unsaved': '有未保存的更改', 'top.search': '搜索歌曲、演示文稿、播放列表…', 'top.playlist': '选择播放列表'
+}

@@ -1,0 +1,191 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens. Components use the Tailwind names (bg-panel, text-muted, ...), which read these variables. */
+:root {
+  --c-base: 14 17 23; --c-panel: 21 25 34; --c-raised: 30 35 49; --c-line: 44 51 69;
+  --c-ink: 232 235 244; --c-muted: 139 148 169;
+  --c-live: 255 85 85; --c-ok: 62 207 142; --c-warn: 245 165 36;
+  --accent-rgb: 25 201 138; --on-accent-rgb: 15 18 28; --accent-fill: none;
+  color-scheme: dark;
+}
+html, body, #root { height: 100%; margin: 0; }
+body {
+  background: rgb(var(--c-base)); color: rgb(var(--c-ink)); overflow: hidden;
+  font-family: "Inter Variable", "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  font-feature-settings: 'cv11', 'ss01'; -webkit-font-smoothing: antialiased;
+}
+:focus-visible { outline: 2px solid rgb(var(--accent-rgb)); outline-offset: 2px; border-radius: 6px; }
+button { transition: background-color .12s ease, border-color .12s ease, color .12s ease, transform .06s ease; }
+button:not(:disabled):active { transform: translateY(1px); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+input, select, textarea { transition: border-color .12s ease, box-shadow .12s ease; border-radius: 8px; }
+input:focus, select:focus, textarea:focus { outline: none; border-color: rgb(var(--accent-rgb)); box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / .25); }
+input[type='range'] { accent-color: rgb(var(--accent-rgb)); }
+input[type='checkbox'], input[type='radio'] { accent-color: rgb(var(--accent-rgb)); }
+select { color-scheme: inherit; }
+button, [role='tab'] { border-radius: 8px; }
+/* The prism accent themes paint their solid accent surfaces as a gradient; every other theme leaves this off. */
+.bg-preview { background-image: var(--accent-fill, none); }
+
+/* Quiet scrollbars that match the theme. */
+* { scrollbar-width: thin; scrollbar-color: rgb(var(--c-line)) transparent; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgb(var(--c-line)); border-radius: 8px; border: 2px solid transparent; background-clip: content-box; }
+::-webkit-scrollbar-thumb:hover { background: rgb(var(--c-muted)); background-clip: content-box; border: 2px solid transparent; }
+
+@keyframes dialog-in { from { opacity: 0; transform: translateY(8px) scale(.985); } to { opacity: 1; transform: none; } }
+@keyframes backdrop-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadein { from { opacity: 0; } to { opacity: 1; } }
+@keyframes ticker { from { transform: translateX(100%); } to { transform: translateX(-100%); } }
+@keyframes fadeout { from { opacity: 1; } to { opacity: 0; } }
+/* Pop-overs, menus and toasts: a short, quiet entrance. Turned off for people who ask for less motion. */
+@keyframes pop-in { from { opacity: 0; transform: translateY(-4px) scale(.98); } to { opacity: 1; transform: none; } }
+@keyframes toast-in { from { opacity: 0; transform: translateY(12px) scale(.97); } to { opacity: 1; transform: none; } }
+@keyframes toast-life { from { width: 100%; } to { width: 0%; } }
+@keyframes toast-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(8px) scale(.97); } }
+@keyframes eq-bar { 0%, 100% { transform: scaleY(.35); } 50% { transform: scaleY(1); } }
+.eq-bars > i { display: block; width: 3px; border-radius: 2px; background: currentColor; transform-origin: bottom; animation: eq-bar .9s ease-in-out infinite; }
+.eq-bars > i:nth-child(2) { animation-delay: -.3s; } .eq-bars > i:nth-child(3) { animation-delay: -.6s; }
+.eq-bars.paused > i { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .eq-bars > i { animation: none; transform: scaleY(.7); } }
+.pop-in { animation: pop-in .14s ease-out both; transform-origin: top; }
+/* Toasts take the window style's colours (panel, line, accent) and a shadow that suits a light or a dark window. */
+.toast { background: rgb(var(--c-panel) / .97); color: rgb(var(--c-ink)); box-shadow: 0 18px 40px -14px rgb(0 0 0 / .6), 0 0 0 1px rgb(var(--c-line) / .9); }
+:root[data-scheme="light"] .toast { box-shadow: 0 14px 34px -12px rgb(15 23 42 / .22), 0 0 0 1px rgb(var(--c-line)); }
+@media (prefers-reduced-motion: reduce) { .pop-in, [data-anim] { animation: none !important; } }
+
+/* Slide transitions and element build animations (the same set is injected into the browser-source page; a test keeps them in step). */
+@keyframes pushin { from { transform: translateX(100%); } to { transform: translateX(0); } }
+@keyframes pushout { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+@keyframes risein { from { transform: translateY(14%); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+@keyframes zoomin { from { transform: scale(.92); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+@keyframes wipein { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes el-fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes el-slide-up { from { opacity: 0; transform: translateY(12%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes el-slide-down { from { opacity: 0; transform: translateY(-12%); } to { opacity: 1; transform: translateY(0); } }
+@keyframes el-slide-left { from { opacity: 0; transform: translateX(12%); } to { opacity: 1; transform: translateX(0); } }
+@keyframes el-slide-right { from { opacity: 0; transform: translateX(-12%); } to { opacity: 1; transform: translateX(0); } }
+@keyframes el-zoom { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: scale(1); } }
+@keyframes el-pop { 0% { opacity: 0; transform: scale(.7); } 70% { opacity: 1; transform: scale(1.06); } 100% { opacity: 1; transform: scale(1); } }
+@keyframes el-appear { from { opacity: 0; } to { opacity: 1; } }
+@keyframes el-exit { from { opacity: 1; } to { opacity: 0; } }
+@keyframes el-wipe-from-left { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes el-wipe-from-right { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0 0 0 0); } }
+@keyframes el-wipe-from-top { from { clip-path: inset(0 0 100% 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes el-wipe-from-bottom { from { clip-path: inset(100% 0 0 0); } to { clip-path: inset(0 0 0 0); } }
+
+/* Prism Slate: icons coloured by what they do. Applies to lucide icons everywhere, except on a filled accent button (the text colour stays readable there). */
+:root[data-icons="function"] svg.lucide-trash2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-xcircle:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-radio:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-square:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-eye-off:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-image-off:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-volume-x:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-circle-x:not(.bg-preview *) { color: var(--ic-red); }
+:root[data-icons="function"] svg.lucide-film:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-play:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-pause:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-timer:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-clock:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-camera:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-megaphone:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-alert-triangle:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-triangle-alert:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-circle-alert:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-fast-forward:not(.bg-preview *) { color: var(--ic-orange); }
+:root[data-icons="function"] svg.lucide-settings:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-settings2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-sliders-horizontal:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-circle-help:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-info:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-zap:not(.bg-preview *) { color: var(--ic-yellow); }
+:root[data-icons="function"] svg.lucide-music:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-music2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-list-music:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-volume2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-waves:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-check:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-circle-check-big:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-plus:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-list-plus:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-folder-plus:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-repeat:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-repeat1:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-shuffle:not(.bg-preview *) { color: var(--ic-green); }
+:root[data-icons="function"] svg.lucide-monitor:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-tv:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-presentation:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-eye:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-snowflake:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-globe:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-search:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-zoom-in:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-zoom-out:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-layout-grid:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-layout-template:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-rows3:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-list:not(.bg-preview *) { color: var(--ic-blue); }
+:root[data-icons="function"] svg.lucide-book-open:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-type:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-align-left:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-align-center:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-align-right:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-message-square:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-pencil:not(.bg-preview *) { color: var(--ic-indigo); }
+:root[data-icons="function"] svg.lucide-image:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-image-icon:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-images:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-layers:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-palette:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-folder-open:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-folder-input:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-folder-minus:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-ungroup:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-git-merge:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-file-up:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-scissors:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-undo2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-redo2:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-rotate-ccw:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-refresh-cw:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-eraser:not(.bg-preview *),
+:root[data-icons="function"] svg.lucide-copy:not(.bg-preview *) { color: var(--ic-violet); }
+/* The music dock's sliders: a thin track filled with the theme's accent up to the value, and a round knob. */
+.music-range { -webkit-appearance: none; appearance: none; height: 16px; background: transparent; cursor: pointer; }
+.music-range:disabled { cursor: default; opacity: .45; }
+.music-range::-webkit-slider-runnable-track { height: 4px; border-radius: 4px; background: linear-gradient(to right, rgb(var(--accent-rgb)) var(--fill, 0%), rgb(var(--c-line)) var(--fill, 0%)); }
+.music-range::-webkit-slider-thumb { -webkit-appearance: none; width: 13px; height: 13px; margin-top: -4.5px; border-radius: 50%; background: rgb(var(--accent-rgb)); box-shadow: 0 0 0 3px rgb(var(--accent-rgb) / .2); transition: transform .1s; }
+.music-range:hover::-webkit-slider-thumb { transform: scale(1.15); }
+.music-range:focus-visible { outline: none; }
+.music-range:focus-visible::-webkit-slider-thumb { box-shadow: 0 0 0 4px rgb(var(--accent-rgb) / .45); }
+
+/* The app's columns glide when the list or the right column folds, unfolds or is reset; never while a handle is being dragged. */
+.app-shell { transition: grid-template-columns .3s cubic-bezier(.32, .72, 0, 1); }
+.app-shell[data-resizing] { transition: none; user-select: none; }
+.sidebar-in { animation: sidebar-in .26s cubic-bezier(.2, .8, .2, 1) backwards; } /* backwards only: a kept transform would trap pop-up menus inside the list */
+@keyframes sidebar-in { from { opacity: 0; transform: translateX(-18px); } to { opacity: 1; transform: none; } }
+.sidebar-out { animation: sidebar-out .26s cubic-bezier(.32, .72, 0, 1) forwards; }
+@keyframes sidebar-out { to { opacity: 0; transform: translateX(-24px); } }
+.strip-in { animation: strip-in .22s ease-out .08s backwards; }
+@keyframes strip-in { from { opacity: 0; } to { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .app-shell { transition: none; } .sidebar-in, .sidebar-out, .strip-in { animation: none; } }
+
+/* Sticky notes: they drop in with a little wobble, sit at a slight tilt, and straighten while you work on them. */
+.sticky-note { transform: rotate(var(--tilt, 0deg)); animation: note-drop .55s cubic-bezier(.2, 1.4, .4, 1) both; transition: transform .2s ease, box-shadow .2s ease; }
+.sticky-note:hover, .sticky-note:focus-within { transform: rotate(0deg) translateY(-2px); }
+.sticky-note.note-leave { animation: note-leave .22s ease-in both; }
+@keyframes note-drop { 0% { opacity: 0; transform: translateY(-28px) rotate(-9deg) scale(.82); } 60% { opacity: 1; transform: translateY(4px) rotate(2deg) scale(1.02); } 100% { opacity: 1; transform: rotate(var(--tilt, 0deg)); } }
+@keyframes note-leave { to { opacity: 0; transform: translateY(14px) rotate(6deg) scale(.86); } }
+/* Performance > Reduce window animations: the operator window changes at once (the audience screen is never affected). */
+:root[data-reduce-motion] *, :root[data-reduce-motion] *::before, :root[data-reduce-motion] *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+@media (prefers-reduced-motion: reduce) { .sticky-note { animation: none; } }
+
+.menu-in { animation: menu-in .14s cubic-bezier(.2, .8, .2, 1) both; }
+@keyframes menu-in { from { opacity: 0; transform: scale(.96); } to { opacity: 1; transform: none; } }
+
+/* The service / presentation header: when it is narrow, its buttons keep only their icons (each has a tooltip). */
+.work-header[data-narrow] .tool-label { display: none; }
+.header-details { animation: fadein .18s ease-out both; }
